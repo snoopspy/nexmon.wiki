@@ -1,3 +1,4 @@
+```
 [prepare]
 bash
 export NDK_ROOT=/root/Android/Sdk/ndk/r11c
@@ -41,4 +42,4 @@ nexutil -d
 nexutil -k1
 cd /data/local/tmp
 ./packet-inject-test wlan0 beacon8.pcap 100 500000 100
-
+```
