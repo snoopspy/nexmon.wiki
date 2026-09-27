@@ -1,8 +1,13 @@
 ```
+[git clone]
+git clone git@github.com/snoopspy/nexmon.git
+git clone git@gitlab.com/gilgil/packet-inject-test.git
+
 [prepare]
 bash
-export NDK_ROOT=/root/Android/Sdk/ndk/r11c
 cd ~/gilgil/nexmon
+git switch bcm43596a0-9.96.17-lineageos21
+export NDK_ROOT=/root/Android/Sdk/ndk/r11c
 source setup_env.sh
 
 [build]
