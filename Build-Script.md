@@ -28,7 +28,7 @@ make install
 [firmware patch]
 cd ~/gilgil/nexmon/patches/bcm43596a0/9.96.17_sta_c0/nexmon
 make
-make install-firmware-los21
+make install-firmware
 
 [packet-inject-test build]
 source /root/gilgil/android-build/android.profile
