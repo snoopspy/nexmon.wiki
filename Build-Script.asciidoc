@@ -1,9 +1,9 @@
+## nexmon full install
+
 ```
 [git clone]
-cd
-cd gilgil
+cd ~/gilgil
 git clone git@github.com:snoopspy/nexmon.git
-git clone git@gitlab.com:gilgil/packet-inject-test.git
 
 [prepare]
 cd ~/gilgil/nexmon
@@ -30,14 +30,39 @@ cd ~/gilgil/nexmon/patches/bcm43596a0/9.96.17_sta_c0/nexmon
 make
 make install-firmware
 
-[packet-inject-test build]
+```
+
+## nexmon simple install
+
+```
+[nexutil]
+cd ~/gilgil/nexmon/utilities/nexutil
+make install
+
+[libnexmon.so]
+cd ~/gilgil/nexmon/utilities/libnexmon
+make install
+
+[firmware patch]
+cd ~/gilgil/nexmon/patches/bcm43596a0/9.96.17_sta_c0/nexmon
+make install-firmware
+```
+
+## packet-inject-test
+
+```
+[git clone]
+cd ~/gilgil
+git clone git@gitlab.com:gilgil/packet-inject-test.git
+
+[build]
 source /root/gilgil/android-build/android.profile
 cd ~/gilgil/packet-inject-test/src
 make
 adb push ~/gilgil/packet-inject-test/bin/packet-inject-test /data/local/tmp
 adb push ~/gilgil/packet-inject-test/bin/beacon8.pcap /data/local/tmp
 
-[packet-inject-test test]
+[test]
 adb root
 adb shell
 setenforce 0
